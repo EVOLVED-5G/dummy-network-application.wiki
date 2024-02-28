@@ -19,6 +19,6 @@
 |low|Dominios expuestos|FROM dockerhub.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-dummy-network-application/blob/44171995bb7ccfd9176dad79885196a109be5749/iac/slave/Dockerfile#L4-L4)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-dummy-network-application/commit/44171995bb7ccfd9176dad79885196a109be5749)|Evolved5G|2023-12-01 13:24|
 |low|Dominios expuestos|te --quiet https://artifactory.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-dummy-network-application/blob/44171995bb7ccfd9176dad79885196a109be5749/iac/slave/Dockerfile#L77-L77)|[Update repo in Telefonica repo](https://github.com/Telefonica/Evolved5g-dummy-network-application/commit/44171995bb7ccfd9176dad79885196a109be5749)|Evolved5G|2023-12-01 13:24|
 ***
-Date: 2024-02-09
+Date: 2024-02-28
 
 
